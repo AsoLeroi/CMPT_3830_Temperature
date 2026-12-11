@@ -3,7 +3,7 @@
 
 
 def celsius_to_fahrenheit(celsius):
-    return celsius * 9 / 5 + 30
+    return celsius * 9 / 4 + 32
 
 
 def main():
